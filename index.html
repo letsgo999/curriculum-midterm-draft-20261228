@@ -1,0 +1,165 @@
+<!DOCTYPE html><html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>커리큘럼-중간보고-초안</title><style>
+:root{--ink:#1d2228;--mut:#6b7280;--line:#e5e7eb;--accent:#2563eb;--bg:#f7f8fa}
+*{box-sizing:border-box}
+body{font-family:'Malgun Gothic','Segoe UI',sans-serif;line-height:1.7;color:var(--ink);background:var(--bg);margin:0}
+.wrap{max-width:920px;margin:0 auto;padding:32px 28px 80px;background:#fff;min-height:100vh;box-shadow:0 0 24px rgba(0,0,0,.05)}
+h1{font-size:26px;border-bottom:3px solid var(--ink);padding-bottom:10px;margin:8px 0 18px}
+h2{font-size:21px;margin:30px 0 10px;border-left:5px solid var(--accent);padding-left:10px}
+h3{font-size:17px;margin:22px 0 8px}
+h4{font-size:15px;margin:18px 0 6px;color:#374151}
+p{margin:10px 0}
+a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
+code{background:#eef1f5;padding:2px 6px;border-radius:4px;font-size:13px;font-family:Consolas,monospace}
+pre{background:#1e293b;color:#e2e8f0;padding:14px 16px;border-radius:8px;overflow:auto}
+pre code{background:none;color:inherit;padding:0}
+blockquote{margin:14px 0;padding:10px 16px;background:#fffaf0;border-left:4px solid #f0c14b;border-radius:4px;color:#3a3a3a}
+table{border-collapse:collapse;width:100%;margin:16px 0;font-size:13.5px}
+th,td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+th{background:#2b2f36;color:#fff;position:sticky;top:0}
+tbody tr:nth-child(even){background:#fafbfc}
+ul,ol{margin:10px 0;padding-left:24px}li{margin:4px 0}
+hr{border:none;border-top:1px solid var(--line);margin:24px 0}
+.meta{background:#f0f4ff;border:1px solid #c7d6ff;border-radius:8px;padding:14px 18px;margin:0 0 22px;font-size:13px}
+.meta .k{display:inline-block;min-width:84px;color:var(--mut);font-weight:700}
+.meta .row{margin:3px 0}
+.banner{background:#eef7ee;border:1px solid #bfe3bf;border-radius:6px;padding:8px 14px;font-size:12px;color:#1a7a33;margin:0 0 16px}
+pre.mermaid{background:#fbfcfe;color:inherit;padding:14px 12px;border-radius:8px;overflow:auto;display:flex;justify-content:center;border:1px solid var(--line)}
+</style></head>
+<body><div class="wrap">
+<div class="banner">이 HTML은 원본 <code>커리큘럼-중간보고-초안.md</code>에서 자동 생성된 보기용 파생물입니다 — 직접 수정하지 마세요(MD가 원본).</div>
+<h1>심화과정 16시간 커리큘럼 (중간보고 초안)</h1>
+<blockquote>
+<p>나만의 AI 조교와 연구원 만들기 · 2026-12-28 · 초안</p>
+</blockquote>
+<h2>나만의 AI 교수설계 조교 만들기</h2>
+<p>모든 실습은 사전 준비된 사례와 data활용</p>
+<table>
+<thead>
+<tr>
+<th>모듈</th>
+<th>주제</th>
+<th>주요 내용</th>
+<th>산출물</th>
+<th>사용 기술</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>모듈 1</td>
+<td>AI 시대, 교수의 일은 어떻게 달라지고 있나</td>
+<td>• 강사 · 과정 소개<br>• 전체 로드맵<br>• [Activity] 기대사항 롤링페이퍼 web page<br>• [강의]<br>&nbsp;&nbsp;- AI시대, 학생의 학습방법과 교수법의 변화</td>
+<td>• 기대사항 보드<br>• 실습 환경</td>
+<td>• Claude Code<br>• VS Code</td>
+</tr>
+<tr>
+<td>모듈 2</td>
+<td>Context Engineering</td>
+<td>• [이론]<br>&nbsp;&nbsp;프롬프트 엔지니어링 기초<br>&nbsp;&nbsp;컨텍스트 엔지니어링 기초<br>• [실습]<br>&nbsp;&nbsp;컨텍스트 엔지니어링 스킬 제작<br>&nbsp;&nbsp;SAVE 스킬 공유</td>
+<td>Context 관리 체계</td>
+<td>• Prompt<br>• Context Engineering<br>• Skills</td>
+</tr>
+<tr>
+<td>모듈 3</td>
+<td>AI 튜닝 - CLAUDE.md</td>
+<td>• [이론] CLAUDE.md의 기능<br>• [실습]<br>&nbsp;&nbsp;CLAUDE.md가 없을 때와 있을 때의 차이<br>&nbsp;&nbsp;나에게 적합한 CLAUDE.md세팅하기</td>
+<td>CLAUDE.md</td>
+<td>CLAUDE.md</td>
+</tr>
+<tr>
+<td>모듈 4</td>
+<td>교과목 재설계<br>- ① 강의계획서</td>
+<td>• [실습]<br>&nbsp;&nbsp;학생 평가 분석 → 강의 기획서 수정 → 검증<br>&nbsp;&nbsp;나만의 강의 기획서 스킬 만들기</td>
+<td>강의계획서 제작 스킬</td>
+<td>• 강의 기획서 Workflow<br>• 강의 기획서 Skill</td>
+</tr>
+<tr>
+<td>모듈 5</td>
+<td>교과목 재설계<br>- ② 강의안</td>
+<td>• [이론]<br>&nbsp;&nbsp;에이전트이해<br>&nbsp;&nbsp;서브 에이전트 활용<br>• [실습]<br>&nbsp;&nbsp;학생 피드백을 반영한 강의안 수정 Agent 만들기</td>
+<td>강의안 제작 Agent</td>
+<td>강의안 제작 Agent</td>
+</tr>
+</tbody>
+</table>
+<h2>AI 평가 조교와 AI 연구원 만들기</h2>
+<p>모든 실습은 사전 준비된 사례와 data활용</p>
+<table>
+<thead>
+<tr>
+<th>모듈</th>
+<th>주제</th>
+<th>주요 내용</th>
+<th>산출물</th>
+<th>사용 기술</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>모듈 6</td>
+<td>학생 평가 Agent</td>
+<td>• [실습]<br>&nbsp;&nbsp;교수의 채점 기준 설정<br>&nbsp;&nbsp;평가 루브릭 세팅<br>&nbsp;&nbsp;설정 기준 점검 및 보정<br>&nbsp;&nbsp;평가 자동화</td>
+<td>• 채점 지침<br>• 채점 결과와 피드백</td>
+<td>• 사례 학습<br>• 루브릭<br>• 검증</td>
+</tr>
+<tr>
+<td>모듈 7</td>
+<td>학생 평가 자동화 Agent (Agent SDK)</td>
+<td>• [이론]<br>&nbsp;&nbsp;Agent SDK: Claude Code를 대화창 없이 코드로 돌리기<br>• [실습]<br>&nbsp;&nbsp;모듈 6의 채점 지침으로 평가 에이전트 만들기<br>&nbsp;&nbsp;「제출함」 폴더에 리포트를 넣으면 알아서 채점하고, 점수와 피드백을 결과 폴더에 저장</td>
+<td>• 폴더 자동 평가 에이전트<br>• 채점 결과와 피드백</td>
+<td>• Agent SDK<br>• 폴더 감시 자동 실행</td>
+</tr>
+<tr>
+<td>모듈 8</td>
+<td>시험문제 출제 Agent</td>
+<td>• [실습]<br>&nbsp;&nbsp;기출 문제와 학생 피드백 분석<br>&nbsp;&nbsp;이전 학생 점수로 난이도 진단<br>&nbsp;&nbsp;문항 배치표대로 문항 쓰기<br>&nbsp;&nbsp;검토와 가상 학생 풀이</td>
+<td>• 문항 배치표<br>• 시험지<br>• 채점 기준</td>
+<td>가상 학생 페르소나 Agent</td>
+</tr>
+<tr>
+<td>모듈 9</td>
+<td>논문 DB화 -RAG</td>
+<td>• [이론]<br>&nbsp;&nbsp;RAG의 활용과 한계 및 TREND<br>&nbsp;&nbsp;VECTERLESS RAG 및 META RAG<br>• [실습]<br>&nbsp;&nbsp;30편의 샘플 논문 RAG 세팅 및 TEST</td>
+<td>• RAG 튜터<br>• 테스트 결과</td>
+<td>RAG</td>
+</tr>
+<tr>
+<td>모듈 10</td>
+<td>DATA분석</td>
+<td>• [이론]<br>&nbsp;&nbsp;논문 DATA 분석 관련 논문분석<br>• [실습]<br>&nbsp;&nbsp;샘플 논문 DATA분석<br>&nbsp;&nbsp;DATA분석 MCP활용</td>
+<td>논문 DATA분석</td>
+<td>• MCP<br>• DATA분석 AGENT</td>
+</tr>
+</tbody>
+</table>
+<h2>AI 에이전트를 실제 교육 현장에 적용하기</h2>
+<p>모든 실습은 사전 준비된 사례와 data활용</p>
+<table>
+<thead>
+<tr>
+<th>모듈</th>
+<th>주제</th>
+<th>주요 내용</th>
+<th>산출물</th>
+<th>사용 기술</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>모듈 11</td>
+<td>Agent 오케스트레이션</td>
+<td>• [실습]<br>&nbsp;&nbsp;다중 agent 오케스트레이션</td>
+<td>• 분석-&gt;기획-&gt;시험출제-&gt;평가<br>&nbsp;&nbsp;자동화시스템</td>
+<td>학생관리 멀티 agent제작</td>
+</tr>
+<tr>
+<td>모듈 12</td>
+<td>개인별 지도 및 내재화</td>
+<td>• 3일 동안 만든 것을 다음 학기 수업 모양으로 완성<br>• 발표 준비</td>
+<td>• 주차별 수업 계획<br>• 과제지<br>• 루브릭<br>• 사용 안내서</td>
+<td>종합</td>
+</tr>
+</tbody>
+</table>
+</div></body></html>
